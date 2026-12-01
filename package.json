@@ -42,7 +42,7 @@
     "valid-url": "^1.0.9"
   },
   "devDependencies": {
-    "@types/body-parser": "^1.19.6",
+    "@types/body-parser": "^2.2.0",
     "@types/cors": "^2.8.19",
     "@types/dotenv": "^8.2.3",
     "@types/express": "^5.0.6",
