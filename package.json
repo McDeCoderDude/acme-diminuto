@@ -37,7 +37,7 @@
     "express-rate-limit": "^8.7.6",
     "helmet": "^9.0.0",
     "mongodb": "^7.10.0",
-    "mongoose": "^9.13.4",
+    "mongoose": "^9.13.6",
     "shortid": "^2.2.8",
     "valid-url": "^1.0.9"
   },
